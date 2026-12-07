@@ -1,6 +1,6 @@
 # Week 1: Noise → Data
 
-**Due:** start of next week's 2h practice slot · **Worth:** up to 8 pts (Assignment 1 portfolio) · **Agents:** expected
+**Due:** start of your next 2-hour practice · **Worth:** up to 8 pts (Assignment 1 portfolio) · **Agents:** expected
 
 ## The idea
 A generative model makes two promises: **`fit(data)`** and **`sample(n)`**. Some also make a third: **`log_prob(x)`**, *how likely is this point?*
@@ -39,7 +39,9 @@ Your grade = the best tier among your classes, as graded by CI on hidden dataset
    - How you chose K (silver) / the number of bins B (gold), with evidence.
    - One thing your agent got wrong, and how you noticed.
 3. `grade_<Class>.png` from `python grader.py models.<Class> --plot`.
-4. **Dataset scout** (for your future studio): pick a modality (images/sprites, animation, music, text, 3D). Find or make a tiny dataset (≥ 200 items, license you can name: CC0 or self-made), and open a PR to the cohort Commons with a 10-line datasheet: source, license, size, format, what's weird about it.
+4. **Dataset scout** (for your future studio): pick a modality (images/sprites, animation, music, text, 3D). Find or make a tiny dataset (≥ 200 items, a license you can name: CC0 or self-made). Describe it in `NOTES.md`: source, license, size, format, what's weird about it.
+
+**Submit:** push everything to your repo, then submit the repo link on Moodle before the deadline. Full instructions: https://absadykovd.github.io/gm-practice/week01/handout.html
 
 ## Defense next week
 Random spot checks, 5 minutes, no agent. You may be asked to:

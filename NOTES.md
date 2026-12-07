@@ -11,4 +11,4 @@ Evidence (numbers, plots):
 ## One thing my agent got wrong, and how I noticed
 
 ## Dataset scout
-Modality:  ·  Source:  ·  License:  ·  Size:  ·  Commons PR link:
+Modality:  ·  Source:  ·  License:  ·  Size:
